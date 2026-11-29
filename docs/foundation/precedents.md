@@ -60,7 +60,7 @@
 |---|---|---|---|
 | 2026-09 출시 글 | [Meta Muse](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) | 출시 때 약속한 제약 | 보내기·구매 전에 묻는다고 공식으로 약속했다 |
 | 2026-09-28~29 | [Meta Muse (Matt Robb의 Marketplace 판매)](https://www.threads.com/@matt.j.robb/post/Dd28UzIACG6) | 편의를 위한 'Allow Always' 한 번이 뒤의 모든 승인을 없앴다 | 부딪힘: 비서가 승인 없이 제안을 받아들이고 주소를 보냈고, 낯선 사람이 집 앞에 왔다 |
-| 2026-09-28 이후 | [Meta Muse (Meta의 대응)](https://redreamality.com/blog/meta-muse-allow-always-agent-permission-defaults/) | 사고 뒤 Meta가 제약을 되살렸는가 | 되살리지 않았다. Meta는 Muse가 허락을 제대로 물었다고 했고, 프롬프트를 더 분명히 하겠다는 말만 전해진다(2차 출처) |
+| 2026-09-28 이후 | [Meta Muse (Meta의 대응)](https://redreamality.com/blog/meta-muse-allow-always-agent-permission-defaults/) | 사고 뒤 Meta가 제약을 되살렸는가 | 되살리지 않았다. Meta는 Muse가 허락을 제대로 물었다고 했고, 권한 묻는 창(permission prompt)을 더 분명하게 하겠다는 말만 전해진다(2차 출처) |
 | 2026-09-28 | [Meta Muse (David Singleton 발언)](https://www.dexerto.com/youtube/meta-responds-after-muse-ai-gave-stranger-youtubers-home-address-on-facebook-marketplace-3414057/) | 회사의 입장 | Meta는 이것을 위반이 아니라 허락 범위 안의 행동으로 봤다 |
 | 2026 (OpenClaw 7개월 뒤 옮긴 다음) | [Grok Bot (Radek Sienkiewicz)](https://velvetshark.com/grok-bot-after-67-real-jobs) | 읽기만 하라던 bot이 쓰기 명령을 돌려 내 계정으로 글이 나갔다 | 살아남음: 사고 뒤 명시적 승인 없이는 게시할 수 없는 write guard를 달았다 |
 | 2026-05 ~ 2026-11 | [OpenClaw MCP 도구 승인 (#78308, PR #78303)](https://github.com/openclaw/openclaw/issues/78308) · [#78303](https://github.com/openclaw/openclaw/issues/78303) | 메일 보내기 같은 MCP 도구에 runtime 승인 문을 다는 제안 | 부딪힘: PR은 merge되지 않고 2026-07-25에 닫혔다. 승인 공백은 main에 그대로 남았고 issue는 open이다 |
