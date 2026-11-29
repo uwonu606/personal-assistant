@@ -67,7 +67,7 @@
 
 ## 새 기능을 넣고 싶을 때
 
-[`docs/constraints/personal-assistant.md`](docs/constraints/personal-assistant.md)에 모아 둔 것이 있다.
+[`docs/constraints/personal-assistant.md`](docs/constraints/personal-assistant.md)에 모아 둔 것이 있다. 그 근거는 `docs/foundation/`의 두 문서에 있다. [`precedents.md`](docs/foundation/precedents.md)는 제약마다 선례 제품이 겪은 이력과 원문 링크이고, [`decisions.md`](docs/foundation/decisions.md)는 누가 무엇을 정했는지, 견준 후보, 아직 정하지 않은 것과 누가 정하는지다.
 
 - 위의 한 줄과, 그 한 줄이 기대는 제약 열하나
 - 하는 것과 하지 않는 것
